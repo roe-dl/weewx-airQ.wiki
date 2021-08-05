@@ -1,6 +1,6 @@
 This extension adds some new units and conversions to WeeWX. They are neccassary for the observations provided by airQ device.
 
-# Concentration
+## Concentration
 
 WeeWX unit group: `group_concentration`
 
@@ -10,7 +10,7 @@ unit | WeeWX unit name | included in | WeeWX observation types | airQ observatio
 mg/m<sup>3</sup> | `milligram_per_meter_cubed` | airQ  |  | co 
 g/m<sup>3</sup>  | `gram_per_meter_cubed`      | airQ  |  | absolute humidity
 
-# Fraction
+## Fraction
 
 WeeWX unit group: `group_fraction`
 
