@@ -6,6 +6,15 @@ WeeWX unit group: `group_concentration`
 
 unit | WeeWX unit name | included in | observation types |
 -----|-----------------|----|-------------------|
-µg/m<sup>3</sup> | microgram_per_meter_cubed | WeeWX | no2 pm1_0 pm2_5 pm10_0, h2s no2 o3 so2
-mg/m<sup>3</sup> | milligram_per_meter_cubed | airQ  | co 
-g/m<sup>3</sup>  | gram_per_meter_cubed      | airQ  | absolute humidity
+µg/m<sup>3</sup> | `microgram_per_meter_cubed` | WeeWX | no2 pm1_0 pm2_5 pm10_0, h2s no2 o3 so2
+mg/m<sup>3</sup> | `milligram_per_meter_cubed` | airQ  | co 
+g/m<sup>3</sup>  | `gram_per_meter_cubed`      | airQ  | absolute humidity
+
+# Fraction
+
+WeeWX unit group: `group_fraction`
+
+unit | WeeWX unit name | included in | observation types |
+-----|-----------------|-------|-------------------|
+ppb  | `ppb`           | airQ  | no2 o3 so2
+ppm  | `ppm`           | WeeWX | co co2 nh3 o3 pb so2, 
